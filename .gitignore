@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local source and processed data
+data/
+
+# Research extracts and audit tables
+research/*.csv
+
+# Generated analysis outputs
+reports/
+
+# Power BI reports embed source-derived data; keep the theme JSON
+powerbi/*.pbix
+*.pbix.autosave
+*.pbix.lock
+*.pbit.autosave
+~$*.pbix
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials*.json
+*credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary and local files
+*.tmp
+*.log
+*.bak
+.DS_Store
+Thumbs.db

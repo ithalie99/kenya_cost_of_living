@@ -1,0 +1,210 @@
+{
+  "name": "Kenya Cost of Living - Warm Impact",
+  "dataColors": [
+    "#176B45",
+    "#C4473A",
+    "#D49A2A",
+    "#19324D",
+    "#2D8C82",
+    "#7756A5",
+    "#4F79A6",
+    "#687780"
+  ],
+  "good": "#176B45",
+  "neutral": "#D49A2A",
+  "bad": "#C4473A",
+  "maximum": "#C4473A",
+  "center": "#D49A2A",
+  "minimum": "#176B45",
+  "null": "#E6DDCF",
+  "firstLevelElements": "#19324D",
+  "secondLevelElements": "#526174",
+  "thirdLevelElements": "#E8DDCB",
+  "fourthLevelElements": "#9C8F7D",
+  "background": "#F3E6D0",
+  "secondaryBackground": "#FFFFFF",
+  "tableAccent": "#176B45",
+  "textClasses": {
+    "callout": {
+      "fontSize": 32,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#19324D"
+    },
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#19324D"
+    },
+    "header": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#19324D"
+    },
+    "label": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI",
+      "color": "#263238"
+    }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "*": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F3E6D0"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "value": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#19324D"
+              }
+            },
+            "fontSize": 32,
+            "bold": true
+          }
+        ],
+        "label": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#526174"
+              }
+            },
+            "fontSize": 12
+          }
+        ],
+        "fillCustom": [
+          {
+            "show": true,
+            "fillColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "accentBar": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#176B45"
+              }
+            },
+            "width": 6
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "*": [
+          {
+            "color": {
+              "solid": {
+                "color": "#19324D"
+              }
+            },
+            "fontSize": 30,
+            "bold": true
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#526174"
+              }
+            },
+            "fontSize": 12
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "general": [
+          {
+            "outlineColor": {
+              "solid": {
+                "color": "#176B45"
+              }
+            },
+            "outlineWeight": 2
+          }
+        ],
+        "header": [
+          {
+            "background": {
+              "solid": {
+                "color": "#19324D"
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "bold": true,
+            "textSize": 12
+          }
+        ],
+        "items": [
+          {
+            "background": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": "#19324D"
+              }
+            },
+            "textSize": 12
+          }
+        ],
+        "date": [
+          {
+            "background": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": "#19324D"
+              }
+            },
+            "bold": true
+          }
+        ],
+        "slider": [
+          {
+            "color": {
+              "solid": {
+                "color": "#176B45"
+              }
+            },
+            "handleFillColor": {
+              "solid": {
+                "color": "#C4473A"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
