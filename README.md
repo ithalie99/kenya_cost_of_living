@@ -1,44 +1,51 @@
 # Kenya Cost of Living Intelligence
 
-This repository contains selected analysis code, methods documentation, and the Power BI report theme for a study of Kenya's consumer price index (CPI). It is a code-and-methods sample, not a packaged dataset or a ready-to-open dashboard.
+An exploratory study of Kenya's consumer price index (CPI), with analysis code, methods notes and a Power BI report theme.
 
 ## Research question
 
 How did Kenya's CPI and reported division contributions change from January 2024 through September 2026, and how can monthly fuel-price and exchange-rate series be compared descriptively with inflation?
 
-The analysis is observational. Co-movement and correlation do not establish cause and effect. CPI describes price changes for a representative basket and does not measure each household's personal cost of living.
+## Key findings
 
-## Public repository contents
+- The CPI rose about 13.3% from January 2024 to September 2026.
+- Food and Non-Alcoholic Beverages was the largest average contributor to annual inflation (January 2025 to September 2026).
+- Transport's contribution grew the most, from 0.1 to 1.6 percentage points.
+- Petrol and diesel changes moved closely with Transport CPI, but the relationship weakens sharply without April and May 2026.
+- No stable relationship was found between the exchange rate and inflation.
 
-- `notebooks/`: analysis and extraction code. Notebook outputs have been cleared from these public copies.
-- `research/data_sources.md`: official source links and acquisition guidance.
-- `research/data_dictionary.md`: descriptions of the local input files expected by the notebooks.
-- `powerbi/Kenya Cost of Living Theme.json`: visual theme only; the Power BI report itself is not included.
+These are observational results and do not show cause. Fuel prices are provisional. CPI describes a representative basket, not each household's costs.
 
-No source PDFs, processed datasets, research extracts, generated charts, written results report, or Power BI report are distributed here. The data used in the original local analysis may be subject to third-party reuse terms that have not been confirmed. This repository does not grant rights to third-party materials.
+## Contents
 
-## Sources and local data
+- `notebooks/`
+  - `01_knbs_data_acquisition`: collecting KNBS reports and extracting CPI values
+  - `02_cpi_exploratory_analysis`: CPI trends, divisions and contributions
+  - `03_inflation_drivers_analysis`: fuel-price and exchange-rate comparisons
+- `research/`: source links and a data dictionary
+- `powerbi/`: report theme only, not the report
 
-The notebooks are not guaranteed to run from a fresh clone: they rely on source documents or intermediate files that are intentionally not bundled. See [the source register](research/data_sources.md) for official publication links and [the data dictionary](research/data_dictionary.md) for expected local input names and fields.
-
-Before downloading, extracting, redistributing, or publishing source-derived data, review the publisher's terms and obtain permission where needed. Keep downloaded source files and generated data in the ignored local `data/` directory. Do not commit raw or processed data unless reuse rights have been confirmed.
+The notebooks are exploratory working records. Their outputs are cleared, but they contain some source values typed into the code and written interpretations. Source PDFs, datasets and the Power BI report are not included.
 
 ## Setup
 
-Use Python 3 and install the pinned dependencies:
+Requires Python 3.12 or newer. In Windows PowerShell:
 
 ```powershell
+git clone https://github.com/ithalie99/kenya_cost_of_living.git
+cd kenya_cost_of_living
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
+jupyter notebook
 ```
 
-Then review each notebook and its required local inputs before running it. Notebook execution may create local data or analysis outputs; these are excluded by `.gitignore`.
+On macOS or Linux, activate with `source .venv/bin/activate`.
 
-## Fuel analysis caveat
+## Running the notebooks
 
-The local research included a provisional Nairobi fuel-price comparison. Its source intervals were not all verified against original EPRA notices. That analysis and its outputs are not included in this public version.
+A fresh clone will not run from start to finish, because the notebooks need local source and intermediate files that are not included. See [data sources](research/data_sources.md) and the [data dictionary](research/data_dictionary.md). The notebooks are numbered in the order they were developed.
 
-## Licensing
+## Data and licensing
 
-No license is provided for third-party data or source publications. Do not assume that public availability permits redistribution or relicensing. Any license added later should clearly distinguish original code and documentation from third-party material.
+Sources include the Kenya National Bureau of Statistics, the Energy and Petroleum Regulatory Authority and the Central Bank of Kenya; see the source register for the rest. Third-party material remains subject to its publishers' terms. This repository grants no rights to it.
